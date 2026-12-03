@@ -61,25 +61,25 @@ Attendees: <names or roles, as given in the transcript>
 
 Input (excerpt):
 
-> "OK, the import flow ships behind a flag, flag off for existing workspaces.
-> The platform lead takes the rollback plan, Friday. Budget for the migration
-> — we didn't close that today."
+> "OK, the spring catalogue goes to existing customers first, new customers in
+> April. The sales lead sends the price list to the printer, Friday. Budget for
+> the trade fair — we didn't close that today."
 
 Output:
 
 ```markdown
-# Product sync — 14 May
+# Sales sync — 14 May
 
-Attendees: product, platform lead, data
+Attendees: sales lead, marketing, finance
 
 ## Decisions
 | # | Decision | Owner | Context |
-| D1 | Ship the import flow behind a feature flag | Platform | Flag stays off for existing workspaces |
+| D1 | Send the spring catalogue to existing customers first | Sales | New customers receive it in April |
 
 ## Action items
 | # | Task | Owner | Due | Notes |
-| A1 | Draft the rollback plan for the import flow | Platform lead | Friday | — |
+| A1 | Send the price list to the printer | Sales lead | Friday | — |
 
 ## Open questions
-- Q1: Budget for the migration — raised by data, not answered
+- Q1: Budget for the trade fair — raised by finance, not answered
 ```

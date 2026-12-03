@@ -33,7 +33,6 @@ unless the skill says so, and fail with a message that names what is missing.
 | `meeting-notes` | A transcript becomes decisions, owners, action items and open questions | user-invocable |
 | `web-research` | A sourced research brief with a confidence note | uses `web_search` and `web_fetch` |
 | `code-review` | A review of a diff against a checklist, findings first | — |
-| `changelog` | A Keep a Changelog changelog from the commit history | — |
 | `data-analysis` | Profiles a CSV or Excel file and writes a report with charts | packages `pandas`, `matplotlib`, `openpyxl`; approval recommended |
 | `document-pdf` | Markdown or HTML to PDF | binaries `pandoc`, `weasyprint`; approval recommended |
 

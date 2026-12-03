@@ -74,12 +74,12 @@ Pango and Cairo system libraries) or pandoc plus a PDF engine such as xelatex.
 
 ## Example
 
-Request: "Make a PDF of the release brief with a table of contents."
+Request: "Make a PDF of the quarterly board brief with a table of contents."
 
 ```bash
-bash scripts/build.sh docs/release-brief.md --toc --title "Release 1.4 brief"
+bash scripts/build.sh docs/board-brief.md --toc --title "Q2 board brief"
 ```
 
 ```text
-wrote /workspace/docs/release-brief.pdf (210 kB)
+wrote /workspace/docs/board-brief.pdf (210 kB)
 ```

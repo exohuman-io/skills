@@ -69,24 +69,28 @@ you are and why. Volume is not the goal; a brief worth trusting is.
 
 ## Example
 
-Request: "Is the new export API rate-limited?"
+Request: "Has our packaging supplier raised its prices this year?"
 
 ```markdown
-# Is the new export API rate-limited?
+# Has our packaging supplier raised its prices this year?
 
-**Short answer.** Yes. Export calls count against the workspace API quota, and
-a 429 response carries a `retry-after` header with the wait time.
+**Short answer.** Yes. The supplier's current price list raises corrugated
+boxes by about 6% from March, and a trade-press article reports the same
+increase across its range.
 
 ## Evidence
 | # | Claim | Source | Date | Note |
-| 1 | Export calls count toward the API quota | [1] | — | Quota section |
-| 2 | 429 responses carry `retry-after` | [1][2] | — | [2] shows a captured response |
+| 1 | Corrugated boxes cost about 6% more from March | [1] | — | Price list, box section |
+| 2 | The increase covers the whole range | [2] | — | [1] lists boxes only |
+
+## Where sources disagree
+- Range covered — [1] shows boxes only, [2] says the whole range
 
 ## Confidence
-**High** — official documentation plus an independent write-up with a captured
-response, both current.
+**Medium** — the supplier's own price list plus one independent report; the
+range-wide claim rests on [2] alone.
 
 ## Sources
-1. Export API — quotas and limits — <publisher>, <date> — <URL> (accessed <date>)
-2. Running into export limits, and what the headers tell you — <publisher>, <date> — <URL> (accessed <date>)
+1. Price list 2026 — <supplier>, <date> — <URL> (accessed <date>)
+2. Packaging prices rise again — <publisher>, <date> — <URL> (accessed <date>)
 ```
